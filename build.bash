@@ -1,0 +1,1 @@
+clang src/*.c -Iinclude -Ivendor -o build/renderer.exe && build/renderer.exe
